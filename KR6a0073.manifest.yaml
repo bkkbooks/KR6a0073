@@ -28,9 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6a0073_000.yaml, hash: 'sha256:9872c6059419dea810ab4d87ce55f4cc684730e286dfc8b2b3d8f4a2ccc212d9'}
-  - {seq: 1, filename: KR6a0073_001.yaml, hash: 'sha256:46a970d11f256c9c217744bc08d76d0500ecdcc0e7e04e4980f6389ae8d93b6a'}
+  - {seq: 1, filename: KR6a0073_001.yaml, hash: 'sha256:390e36516ec1a4cf7612d4d6bebf8c72a863ffaf791e3211f2a2b55a103cf6d3'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6a0073_001.markers.yaml, hash: 'sha256:f597145abcac65f7e5cceba72c7827a9c077e3881f4f7c7720bb0a2f2648c0c6'}
+  - {seq: 0, role: markers, filename: assets/KR6a0073_000.markers.yaml, hash: 'sha256:9f3bcb711e798869d868e6ca960e1f649515933c01965ba5c81e1206de47e4be'}
+  - {seq: 1, role: markers, filename: assets/KR6a0073_001.markers.yaml, hash: 'sha256:b103d3d63a124b56e441645823347a1bcd8c74317f490c20f67a562acf4f70a3'}
 table_of_contents:
 - ref:
     seq: 1
@@ -42,7 +43,4 @@ table_of_contents:
   label: 佛說須達經
   type: juan
   level: 1
-hash: sha256:95c3530655eebd8e824d755bb4110f9b4710da08802cd156aec5d700276501ab
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:47a86d27d0bb9a5c1f3efb646c17598ef4d02f33e8b8b08f8a45f99574f817ea
