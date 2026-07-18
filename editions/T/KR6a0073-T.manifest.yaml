@@ -22,7 +22,7 @@ assets:
   - {seq: 0, filename: KR6a0073_000-T.yaml, hash: 'sha256:9872c6059419dea810ab4d87ce55f4cc684730e286dfc8b2b3d8f4a2ccc212d9'}
   - {seq: 1, filename: KR6a0073_001-T.yaml, hash: 'sha256:390e36516ec1a4cf7612d4d6bebf8c72a863ffaf791e3211f2a2b55a103cf6d3'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6a0073_000-T.markers.yaml, hash: 'sha256:a1245ab413dac7713b64fa3bef680efb20dffdb844814d46c243b80ef96d6f6a'}
+  - {seq: 0, role: markers, filename: assets/KR6a0073_000-T.markers.yaml, hash: 'sha256:93fd229357c4e37423102a5733825cc101130f6c85525b784f762791ed0e27cc'}
   - {seq: 1, role: markers, filename: assets/KR6a0073_001-T.markers.yaml, hash: 'sha256:6024205b1ce06984b211cbee59b7312f4dbaaef2f7e03066b9eeed20d9ffa5bf'}
 table_of_contents:
 - ref:
@@ -35,4 +35,4 @@ table_of_contents:
   label: 佛說須達經
   type: juan
   level: 1
-hash: sha256:823d23f105266ffce743c92b75c7448ec32cdc8d00246429d034e71a9d0a308b
+hash: sha256:d49423e11d0109064c4817f6bcb81410ad321b51d83aeebabc5648dc3f2bca7f
